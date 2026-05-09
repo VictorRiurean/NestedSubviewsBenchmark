@@ -1,0 +1,794 @@
+[
+  {
+    "testIdentifier" : "PerformanceUITests/test_perf_dashboard_scroll_nestedStruct()",
+    "testIdentifierURL" : "test://com.apple.xcode/NestedSubviewsBenchmark/NestedSubviewsBenchmarkUITests/PerformanceUITests/test_perf_dashboard_scroll_nestedStruct",
+    "testRuns" : [
+      {
+        "device" : {
+          "deviceId" : "4D6EA539-D6E6-42F5-BF11-B2162DEFCB0A",
+          "deviceName" : "iPhone 17 Pro"
+        },
+        "metrics" : [
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              204.8,
+              -53.248,
+              131.072,
+              122.88,
+              98.304
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Cycles",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.cycles",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              4109920.625,
+              3881314.132,
+              4050719.718,
+              3782699.551,
+              3392803.692
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kC"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Clock Monotonic Time",
+            "identifier" : "com.apple.dt.XCTMetric_Clock.time.monotonic",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              24.391914878,
+              17.099357985,
+              16.534979227,
+              13.501082111,
+              12.485170907
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Time",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.time",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              1.61563899,
+              1.4023315140000001,
+              1.512980342,
+              1.449698659,
+              1.1621967910000002
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Instructions Retired",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.instructions_retired",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              1798087.802,
+              1756438.507,
+              1738964.34,
+              1773318.39,
+              1755657.448
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kI"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Peak Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical_peak",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              33132.544,
+              33161.216,
+              33230.848,
+              33374.208,
+              33497.088
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          }
+        ],
+        "testPlanConfiguration" : {
+          "configurationId" : "1",
+          "configurationName" : "Test Scheme Action"
+        }
+      }
+    ]
+  },
+  {
+    "testIdentifier" : "PerformanceUITests/test_perf_dashboard_scroll_viewBuilder()",
+    "testIdentifierURL" : "test://com.apple.xcode/NestedSubviewsBenchmark/NestedSubviewsBenchmarkUITests/PerformanceUITests/test_perf_dashboard_scroll_viewBuilder",
+    "testRuns" : [
+      {
+        "device" : {
+          "deviceId" : "4D6EA539-D6E6-42F5-BF11-B2162DEFCB0A",
+          "deviceName" : "iPhone 17 Pro"
+        },
+        "metrics" : [
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              -4.096,
+              143.36,
+              36.864,
+              159.744,
+              12.288
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Cycles",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.cycles",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              3628933.14,
+              3184241.237,
+              3250990.99,
+              3123159.03,
+              3216333.92
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kC"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Clock Monotonic Time",
+            "identifier" : "com.apple.dt.XCTMetric_Clock.time.monotonic",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              22.082671628,
+              12.331468626000001,
+              12.194870306,
+              12.164658799000001,
+              12.212832187
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Time",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.time",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              1.277437281,
+              1.104449674,
+              1.054355227,
+              1.024684681,
+              1.05166066
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Instructions Retired",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.instructions_retired",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              1765127.183,
+              1757418.628,
+              1751392.989,
+              1731611.3,
+              1750065.563
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kI"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Peak Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical_peak",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              32370.688,
+              32505.856,
+              32538.624,
+              32710.656,
+              32722.944
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          }
+        ],
+        "testPlanConfiguration" : {
+          "configurationId" : "1",
+          "configurationName" : "Test Scheme Action"
+        }
+      }
+    ]
+  },
+  {
+    "testIdentifier" : "PerformanceUITests/test_perf_dashboard_unrelatedTick_nestedStruct()",
+    "testIdentifierURL" : "test://com.apple.xcode/NestedSubviewsBenchmark/NestedSubviewsBenchmarkUITests/PerformanceUITests/test_perf_dashboard_unrelatedTick_nestedStruct",
+    "testRuns" : [
+      {
+        "device" : {
+          "deviceId" : "4D6EA539-D6E6-42F5-BF11-B2162DEFCB0A",
+          "deviceName" : "iPhone 17 Pro"
+        },
+        "metrics" : [
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              126.976,
+              126.976,
+              139.264,
+              126.976,
+              -20.48
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Cycles",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.cycles",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              9229205.577,
+              8619700.444,
+              8525631.218,
+              8956274.016,
+              7889971.752
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kC"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Clock Monotonic Time",
+            "identifier" : "com.apple.dt.XCTMetric_Clock.time.monotonic",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              15.656836793000002,
+              15.072333919,
+              14.604276555,
+              15.441591616,
+              13.940082513
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Time",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.time",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              2.8191251050000004,
+              2.63325149,
+              2.512641744,
+              2.658298359,
+              2.304215208
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Instructions Retired",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.instructions_retired",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              5141079.148,
+              5158819.476,
+              5150282.261,
+              5187444.627,
+              5138969.412
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kI"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Peak Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical_peak",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              33132.544,
+              33259.52,
+              33398.784,
+              33579.008,
+              33533.952
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          }
+        ],
+        "testPlanConfiguration" : {
+          "configurationId" : "1",
+          "configurationName" : "Test Scheme Action"
+        }
+      }
+    ]
+  },
+  {
+    "testIdentifier" : "PerformanceUITests/test_perf_dashboard_unrelatedTick_viewBuilder()",
+    "testIdentifierURL" : "test://com.apple.xcode/NestedSubviewsBenchmark/NestedSubviewsBenchmarkUITests/PerformanceUITests/test_perf_dashboard_unrelatedTick_viewBuilder",
+    "testRuns" : [
+      {
+        "device" : {
+          "deviceId" : "4D6EA539-D6E6-42F5-BF11-B2162DEFCB0A",
+          "deviceName" : "iPhone 17 Pro"
+        },
+        "metrics" : [
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              28.672,
+              131.072,
+              49.152,
+              61.44,
+              12.288
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Cycles",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.cycles",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              7767861.608,
+              7401447.174,
+              7823161.793,
+              7767794.406,
+              7419295.845
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kC"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Clock Monotonic Time",
+            "identifier" : "com.apple.dt.XCTMetric_Clock.time.monotonic",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              14.158949266,
+              13.856799422000002,
+              14.144469588000002,
+              13.91074644,
+              13.555919338
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Time",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.time",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              2.168072898,
+              2.2537722120000003,
+              2.328584438,
+              2.2623093780000003,
+              2.1390647950000004
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Instructions Retired",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.instructions_retired",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              5127079.626,
+              5141212.584,
+              5125797.21,
+              5141186.537,
+              5152583.956
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kI"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Peak Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical_peak",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              33722.368,
+              33857.536,
+              33918.976,
+              33976.32,
+              34021.376
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          }
+        ],
+        "testPlanConfiguration" : {
+          "configurationId" : "1",
+          "configurationName" : "Test Scheme Action"
+        }
+      }
+    ]
+  },
+  {
+    "testIdentifier" : "PerformanceUITests/test_perf_synthetic_unrelatedTick_nestedStruct()",
+    "testIdentifierURL" : "test://com.apple.xcode/NestedSubviewsBenchmark/NestedSubviewsBenchmarkUITests/PerformanceUITests/test_perf_synthetic_unrelatedTick_nestedStruct",
+    "testRuns" : [
+      {
+        "device" : {
+          "deviceId" : "4D6EA539-D6E6-42F5-BF11-B2162DEFCB0A",
+          "deviceName" : "iPhone 17 Pro"
+        },
+        "metrics" : [
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              16.384,
+              229.376,
+              20.48,
+              53.248,
+              90.112
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Cycles",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.cycles",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              8380268.298,
+              8195451.719,
+              7515526.11,
+              7671215.436,
+              7490216.082
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kC"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Clock Monotonic Time",
+            "identifier" : "com.apple.dt.XCTMetric_Clock.time.monotonic",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              10.790092182,
+              10.742346536000001,
+              10.467299625,
+              10.341257312,
+              10.193122783000002
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Time",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.time",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              2.491100325,
+              2.3739782600000003,
+              2.205836268,
+              2.1230809010000002,
+              2.051035918
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Instructions Retired",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.instructions_retired",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              5076829.345,
+              5068580.624,
+              5056411.001,
+              5079496.767,
+              5067932.049
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kI"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Peak Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical_peak",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              34029.568,
+              34267.136,
+              34291.712,
+              34349.056,
+              34443.264
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          }
+        ],
+        "testPlanConfiguration" : {
+          "configurationId" : "1",
+          "configurationName" : "Test Scheme Action"
+        }
+      }
+    ]
+  },
+  {
+    "testIdentifier" : "PerformanceUITests/test_perf_synthetic_unrelatedTick_viewBuilder()",
+    "testIdentifierURL" : "test://com.apple.xcode/NestedSubviewsBenchmark/NestedSubviewsBenchmarkUITests/PerformanceUITests/test_perf_synthetic_unrelatedTick_viewBuilder",
+    "testRuns" : [
+      {
+        "device" : {
+          "deviceId" : "4D6EA539-D6E6-42F5-BF11-B2162DEFCB0A",
+          "deviceName" : "iPhone 17 Pro"
+        },
+        "metrics" : [
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              20.48,
+              4.096,
+              12.288,
+              12.288,
+              53.248
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Cycles",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.cycles",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              7549639.11,
+              7252648.168,
+              7260493.602,
+              7285961.752,
+              7179092.946
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kC"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Clock Monotonic Time",
+            "identifier" : "com.apple.dt.XCTMetric_Clock.time.monotonic",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              11.007088345000001,
+              10.85690413,
+              10.900865186,
+              10.892862732000001,
+              10.84489767
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Time",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.time",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              2.107195811,
+              2.053721352,
+              2.0855029060000003,
+              2.186587699,
+              2.14336168
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "s"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "CPU Instructions Retired",
+            "identifier" : "com.apple.dt.XCTMetric_CPU.instructions_retired",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              5039568.862,
+              5040353.914,
+              5047518.279,
+              5062325.163,
+              5029224.989
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kI"
+          },
+          {
+            "baselineAverage" : 0,
+            "baselineName" : "",
+            "displayName" : "Memory Peak Physical",
+            "identifier" : "com.apple.dt.XCTMetric_Memory.physical_peak",
+            "maxPercentRegression" : 10,
+            "maxPercentRelativeStandardDeviation" : 10,
+            "maxRegression" : 0,
+            "maxStandardDeviation" : 10,
+            "measurements" : [
+              34607.104,
+              34623.488,
+              34635.776,
+              34648.064,
+              34721.792
+            ],
+            "polarity" : "prefers smaller",
+            "unitOfMeasurement" : "kB"
+          }
+        ],
+        "testPlanConfiguration" : {
+          "configurationId" : "1",
+          "configurationName" : "Test Scheme Action"
+        }
+      }
+    ]
+  }
+]

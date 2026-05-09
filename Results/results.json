@@ -1,0 +1,172 @@
+[
+  {
+    "counts": {
+      "Dashboard": 206,
+      "LiveTicker": 206
+    },
+    "elapsed_ms": 6614,
+    "iterations": 0,
+    "scenario": "live-ticker",
+    "style": "nestedStruct",
+    "surface": "dashboard",
+    "total_body_runs": 412
+  },
+  {
+    "counts": {
+      "BalanceHeader": 110,
+      "CardTile": 440,
+      "CardsCarousel": 110,
+      "Dashboard": 110,
+      "LiveTicker": 110,
+      "PromoBanner": 110,
+      "QuickAction": 550,
+      "QuickActions": 110,
+      "TransactionRow": 1540,
+      "TransactionsList": 110
+    },
+    "elapsed_ms": 7950,
+    "iterations": 0,
+    "scenario": "live-ticker",
+    "style": "viewBuilder",
+    "surface": "dashboard",
+    "total_body_runs": 3300
+  },
+  {
+    "counts": {
+      "TransactionDetail": 8
+    },
+    "elapsed_ms": 56806,
+    "iterations": 8,
+    "scenario": "navigate",
+    "style": "nestedStruct",
+    "surface": "dashboard",
+    "total_body_runs": 8
+  },
+  {
+    "counts": {
+      "TransactionDetail": 8
+    },
+    "elapsed_ms": 49459,
+    "iterations": 8,
+    "scenario": "navigate",
+    "style": "viewBuilder",
+    "surface": "dashboard",
+    "total_body_runs": 8
+  },
+  {
+    "counts": {
+      "TransactionRow": 195
+    },
+    "elapsed_ms": 52431,
+    "iterations": 20,
+    "scenario": "scroll",
+    "style": "nestedStruct",
+    "surface": "dashboard",
+    "total_body_runs": 195
+  },
+  {
+    "counts": {
+      "TransactionRow": 388
+    },
+    "elapsed_ms": 52392,
+    "iterations": 20,
+    "scenario": "scroll",
+    "style": "viewBuilder",
+    "surface": "dashboard",
+    "total_body_runs": 388
+  },
+  {
+    "counts": {
+      "BalanceHeader": 30,
+      "Dashboard": 30
+    },
+    "elapsed_ms": 20887,
+    "iterations": 30,
+    "scenario": "targeted-state",
+    "style": "nestedStruct",
+    "surface": "dashboard",
+    "total_body_runs": 60
+  },
+  {
+    "counts": {
+      "BalanceHeader": 30,
+      "CardTile": 120,
+      "CardsCarousel": 30,
+      "Dashboard": 30,
+      "LiveTicker": 30,
+      "PromoBanner": 30,
+      "QuickAction": 150,
+      "QuickActions": 30,
+      "TransactionRow": 444,
+      "TransactionsList": 30
+    },
+    "elapsed_ms": 21533,
+    "iterations": 30,
+    "scenario": "targeted-state",
+    "style": "viewBuilder",
+    "surface": "dashboard",
+    "total_body_runs": 924
+  },
+  {
+    "counts": {
+      "BalanceHeader": 30,
+      "Dashboard": 30
+    },
+    "elapsed_ms": 21198,
+    "iterations": 30,
+    "scenario": "unrelated-tick",
+    "style": "nestedStruct",
+    "surface": "dashboard",
+    "total_body_runs": 60
+  },
+  {
+    "counts": {
+      "BalanceHeader": 30,
+      "CardTile": 120,
+      "CardsCarousel": 30,
+      "Dashboard": 30,
+      "LiveTicker": 30,
+      "PromoBanner": 30,
+      "QuickAction": 150,
+      "QuickActions": 30,
+      "TransactionRow": 444,
+      "TransactionsList": 30
+    },
+    "elapsed_ms": 21657,
+    "iterations": 30,
+    "scenario": "unrelated-tick",
+    "style": "viewBuilder",
+    "surface": "dashboard",
+    "total_body_runs": 924
+  },
+  {
+    "counts": {
+      "Parent": 50
+    },
+    "elapsed_ms": 27340,
+    "iterations": 50,
+    "scenario": "unrelated-tick",
+    "style": "nestedStruct",
+    "surface": "synthetic",
+    "total_body_runs": 50
+  },
+  {
+    "counts": {
+      "Parent": 50,
+      "Subview1": 50,
+      "Subview2": 50,
+      "Subview3": 50,
+      "Subview4": 50,
+      "Subview5": 50,
+      "Subview6": 50,
+      "Subview7": 50,
+      "Subview8": 50
+    },
+    "elapsed_ms": 28742,
+    "iterations": 50,
+    "scenario": "unrelated-tick",
+    "style": "viewBuilder",
+    "surface": "synthetic",
+    "total_body_runs": 450
+  }
+]
